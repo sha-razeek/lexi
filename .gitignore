@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+._*
+
+# Swift / Xcode build artifacts
+.build/
+.swiftpm/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+
+# Compiled app bundle
+Lexi.app/
+
+# Large downloadable Kaikki dumps and generated offline SQLite databases
+# Regenerate with: ./Scripts/download_dictionaries.sh
+Data/raw/
+Data/dictionaries/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.jsonl
+*.jsonl.gz
