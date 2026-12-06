@@ -6,12 +6,28 @@
   <img src="docs/screenshots/lookup-popup.jpg" alt="Lexi Liquid Glass Quick Lookup Popup" width="760" />
 </p>
 
-## Download
+## Download & Installation
 
 Grab the latest Apple Silicon (`arm64`, macOS 15+) installer from [GitHub Releases](https://github.com/sha-razeek/lexi/releases/latest):
 
 - **`Lexi-1.0.0-macOS-arm64.dmg`** — Full installer with pre-bundled offline **English** (1.36M words) and **Indonesian** (35K words) dictionaries.
 - **`Lexi-1.0.0-macOS-arm64-lite.zip`** — Lightweight app bundle; download any language on demand inside **Settings → Languages**.
+
+### Installing an Unsigned App on macOS
+
+Lexi is distributed as an **unsigned / ad-hoc signed** open-source app (not notarized with a paid Apple Developer certificate). When you download and open it for the first time, macOS Gatekeeper may warn that *"Apple could not verify Lexi"* or *"Lexi is damaged and can't be opened"*.
+
+1. Drag **`Lexi.app`** into your **`/Applications`** folder.
+2. **Option A — System Settings (GUI):**
+   - Double-click **`Lexi.app`** once and dismiss the warning.
+   - Open **System Settings → Privacy & Security**, scroll down to the **Security** section, and click **Open Anyway** next to Lexi.
+   - Confirm by clicking **Open** (you only need to do this once).
+3. **Option B — Terminal (one command):**
+   ```bash
+   xattr -cr /Applications/Lexi.app
+   open /Applications/Lexi.app
+   ```
+   *(Clears the `com.apple.quarantine` download flag on `Lexi.app`.)*
 
 ## Features
 
