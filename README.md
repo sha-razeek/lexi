@@ -1,4 +1,4 @@
-# Lexi — Modern Glass macOS Menu Bar Dictionary
+# Lexi
 
 **Lexi** is a native macOS menu bar dictionary app built with Swift, SwiftUI, and macOS Liquid Glass (`NSGlassEffectView` / `.glassEffect`) for instant, 100% offline lookups — **zero macOS permissions required**.
 
